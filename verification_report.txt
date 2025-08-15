@@ -1,0 +1,27 @@
+KITTI-Format PandaSet Calibration Verification Report
+============================================================
+
+Processing Summary:
+  - Dataset split: training
+  - Processed frames: 25/25
+  - Success rate: 100.0%
+  - Total objects: 2398
+
+Object Type Distribution:
+  - Car: 1774 (74.0%)
+  - Cyclist: 25 (1.0%)
+  - DontCare: 410 (17.1%)
+  - Misc: 50 (2.1%)
+  - Pedestrian: 100 (4.2%)
+  - Truck: 39 (1.6%)
+
+Generated Files:
+  - Individual results: verification_results/
+  - Summary image: verification_summary.jpg
+  - This report: verification_report.txt
+
+Calibration Quality Assessment:
+  - Point cloud alignment with image features
+  - 3D box projection accuracy
+  - Alignment between 3D projections and 2D annotations
+  - Different object types shown in different colors
